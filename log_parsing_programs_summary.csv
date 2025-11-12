@@ -1,0 +1,21 @@
+Program #,Title,Category,Key Concepts
+1,Parse Apache/Nginx access logs using regex,Basic Parsing,regex, pattern matching, log format parsing
+2,Parse structured JSON logs,Structured Logs,JSON parsing, structured data, filtering
+3,Count specific errors in log file,Analysis,Counter, error aggregation, statistics
+4,Calculate response time statistics,Performance Analysis,statistics module, mean/median, performance metrics
+5,Filter logs within time range,Filtering,datetime parsing, time-based filtering
+6,Detect traffic spikes (anomaly detection),Anomaly Detection,threshold detection, anomaly identification
+7,Aggregate logs by HTTP status code,Aggregation,defaultdict, grouping, aggregation
+8,Security - Detect failed login attempts,Security,security monitoring, brute force detection
+9,Parse multi-line stack traces,Error Analysis,multi-line parsing, stack trace extraction
+10,Real-time log stream processing,Streaming,real-time processing, stream handling
+11,Parse CSV format application logs,Structured Logs,CSV parsing, structured data handling
+12,Handle rotated log files,File Handling,log rotation, multiple file processing
+13,Correlate distributed traces by request ID,Distributed Systems,request tracing, correlation, distributed debugging
+14,Identify performance bottlenecks,Performance,bottleneck detection, service latency analysis
+15,Extract metrics for monitoring (Prometheus format),Monitoring,metric extraction, observability
+16,Track memory/CPU from system logs,System Monitoring,resource monitoring, threshold alerting
+17,Parse Kubernetes pod logs,Kubernetes,K8s log parsing, container logs
+18,Analyze API endpoint latency patterns,API Performance,latency analysis, P95/P99, performance metrics
+19,Build log aggregation pipeline,Pipeline,aggregation, pipeline design, OOP
+20,Complete log parser with alerting system,Production System,alert rules, production-ready parser, alerting
